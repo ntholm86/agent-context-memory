@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased - 0.10.0-dev
+
+- Added explicit policy state to the accepted-record envelope.
+- Added durable acceptance receipts and four observable submission states.
+- Added projection freshness, deletion and correction-coverage states.
+- Added retention and erasure lifecycle states, including incomplete erasure.
+- Added provenance/conflict-aware retrieval candidate state.
+- Clarified the trust-state vocabulary and first-reader degraded-state guidance.
+- Reconciled ordinary append-only preservation with authorized R-08 erasure.
+
 ## v0.9.0 - 2026-11-28
 
 Canonical Agent Context Memory release.
