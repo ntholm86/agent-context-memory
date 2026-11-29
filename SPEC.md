@@ -190,6 +190,10 @@ Each row gives a falsifiable implementation check.
 - **Ceiling:** the top of the memory, declared by its principal (in the reference layout, the `.acm-root` marker); resolution never looks above it.
 - **Marker:** a label on a record that flags a decision or a reversal, so that views can select it.
 - **Acceptance boundary:** the mechanism that admits records and enforces roles, immutability and collision handling.
+- **Acceptance receipt:** durable proof that an identified record content revision was accepted in a scope under stated policy and authority revisions; local writing or queueing does not create it.
+- **Projection state:** the usability state of a derived view: `current`, `stale`, `partial`, `rebuilding`, `failed`, `unknown` or `deletion-incomplete`; only `current` may answer as usable source-backed context.
+- **Retention availability:** the state of a record's source and declared copies: `retained`, `withheld`, `legal-hold`, `erasure-requested`, `erasure-incomplete` or `erased`; `missing/unverified` is failure, not availability.
+- **Retrieval candidate:** one returned memory claim or record together with its source, author, acceptance, projection, policy, conflict and availability state; metadata uncertainty prevents an authoritative-current presentation.
 - **Capture-author separation:** the observed agent cannot author or suppress its independent observation record.
 - **Convergence:** scoped work-queue exhaustion plus bounded independent evaluation with no findings, not an agent declaration.
 
