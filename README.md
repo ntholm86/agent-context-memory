@@ -33,6 +33,7 @@ To start, create a memory repository of your own that follows the specification,
 - **How big does it get?** A task reads the mandates and the scope's current learning and reaches the rest by reference, so what it costs to read does not grow with the number of records, writers or years (R-20). Record what the code cannot tell (decisions, reasons, corrections, constraints) and keep the rest out: everything admitted costs every later reader. How the files are stored is the implementation's choice.
 - **What does it cost?** Net cost is tokens, developer days, speed and quality. The saving is mostly time, which the memory does not measure; it is yours to be aware of, not to prove.
 - **Can a person audit it?** By exception: marked reversals and decisions, derived views and sampled source, not every record (R-20).
+- **Can it tell when memory is unsafe or incomplete?** Yes. Local or queued records are not accepted source until an acceptance receipt exists; stale, partial or failed projections are unavailable; incomplete erasure is not reported erased; and retrieved candidates expose provenance, policy, conflict and availability state rather than pretending degraded memory is current.
 
 ## Citation
 
