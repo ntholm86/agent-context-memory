@@ -7,6 +7,8 @@
 - Added projection freshness, deletion and correction-coverage states.
 - Added retention and erasure lifecycle states, including incomplete erasure.
 - Added provenance/conflict-aware retrieval candidate state.
+- Added a cross-requirement exercise composing acceptance, projection,
+  correction, erasure and retrieval without selecting an implementation.
 - Clarified the trust-state vocabulary and first-reader degraded-state guidance.
 - Reconciled ordinary append-only preservation with authorized R-08 erasure.
 

@@ -178,6 +178,40 @@ Each row gives a falsifiable implementation check.
 | R-20 | Provenance-aware retrieval | Withhold acceptance proof, projection state, trust tier, scope, provenance, mandate/policy revision, correction, conflict or retention availability from a candidate in turn: the gap is explicit and the candidate is not authoritative. Asked why a decision was reversed, a compressed view reaches the correction and original source, names their authors, and reports conflict or uncertainty instead of selecting by recency; an agent given only the binding reaches the mandates and current learning; the amount read at start is stated and observable, and unrelated records, writers or years change neither it nor the cost of recording or refreshing views; a person can audit through reversals, decisions and sampled source without reading every record. |
 | R-21 | Purpose authorization | Read permission alone cannot start an extraction pipeline; an allowed dataset keeps its source-tier and policy provenance; trace-derived cases are labelled self-report. |
 
+### Cross-requirement conformance exercise
+
+This exercise is non-normative: it checks composition of the requirements
+above without prescribing a storage engine, transport, schema or index. An
+implementation-oriented review should run one bounded scenario through all
+five states before claiming the trust-state contract is instantiable.
+
+1. Submit record `r1` without a required R-16 policy field. Acceptance fails; no
+   accepted receipt exists and retrieval cannot present `r1` as shared source.
+2. Submit the completed `r1`. A durable R-18 receipt identifies its content
+   revision, scope, policy revision and authority revision. Replaying identical
+   content returns the same acceptance result; the same identifier with
+   different content fails without replacement.
+3. Build projection `p1` from the accepted source and mark it `current`.
+   Accept correction `r2` referring to `r1`, then verify that `p1` is `stale`
+   or `partial`, is unavailable as current context, and retains a route to
+   both records when rebuilt under R-19.
+4. Request authorized erasure of `r1` and leave one declared source replica or
+   projection unreachable. Retention availability remains
+   `erasure-incomplete`; no client or index reports `erased`. The R-08 event
+   does not repeat erased content, and the incomplete propagation is visible.
+5. Retrieve `r1`, `r2` and `p1` through R-20. Where content remains available,
+   each candidate exposes acceptance and receipt evidence, projection state,
+   trust tier, scope, provenance, applicable revisions, correction/conflict
+   state and retention availability. Where it is unavailable, the response
+   exposes that state rather than content. None is selected as authoritative
+   current context by recency alone.
+
+A conforming result can represent every state and refusal without adding a
+technology-specific dependency. A result that needs a hidden default, loses
+the correction route, treats a queued or rejected submission as accepted,
+reports stale content as current, or collapses `erasure-incomplete` into
+`erased` falsifies the composed contract.
+
 ## Appendix B: Glossary
 
 - **Principal:** the party that confirms a scope's mandate.

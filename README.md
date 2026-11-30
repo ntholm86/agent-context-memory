@@ -35,6 +35,11 @@ To start, create a memory repository of your own that follows the specification,
 - **Can a person audit it?** By exception: marked reversals and decisions, derived views and sampled source, not every record (R-20).
 - **Can it tell when memory is unsafe or incomplete?** Yes. Local or queued records are not accepted source until an acceptance receipt exists; stale, partial or failed projections are unavailable; incomplete erasure is not reported erased; and retrieved candidates expose provenance, policy, conflict and availability state rather than pretending degraded memory is current.
 
+Appendix A's cross-requirement exercise carries one synthetic record through
+acceptance, projection, correction, erasure and retrieval. It is a
+technology-neutral implementability check, not evidence that an implementation
+already conforms.
+
 ## Citation
 
 Cite ACM using [CITATION.cff](./CITATION.cff). The latest published release is v0.9.0, with version DOI [10.5281/zenodo.24624570](https://doi.org/10.5281/zenodo.24624570); the concept DOI [10.5281/zenodo.20785505](https://doi.org/10.5281/zenodo.20785505) covers all versions. Version 0.8.0 is preserved at [10.5281/zenodo.24469043](https://doi.org/10.5281/zenodo.24469043), 0.7.0 at [10.5281/zenodo.24455165](https://doi.org/10.5281/zenodo.24455165), and 0.5.0 at [10.5281/zenodo.24431974](https://doi.org/10.5281/zenodo.24431974). Published versions retain the title under which they were released. `0.10.0-dev` is an unpublished working draft and has no release DOI.
