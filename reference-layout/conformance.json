@@ -1,0 +1,86 @@
+{
+  "about": "Machine-readable examples for the illustrative reference layout (SPEC section 7). Implementations of the layout run these in their own tests, so the copies they keep cannot drift. Not normative beyond the requirements they illustrate.",
+  "record_envelope": {
+    "requirement": "R-16",
+    "required_fields": [
+      "record",
+      "format",
+      "time",
+      "scope",
+      "repository",
+      "agent",
+      "actor-mode",
+      "authority",
+      "session",
+      "mandate",
+      "sensitivity-or-data-class",
+      "retention-state",
+      "retention-policy-revision",
+      "training-use-policy",
+      "provenance",
+      "source-or-derivation",
+      "conflict-state",
+      "projection-state",
+      "submission-state",
+      "acceptance-receipt",
+      "independent-evidence-state",
+      "independent-evidence-receipt"
+    ],
+    "allowed_values": {
+      "actor-mode": [
+        "human-guided",
+        "autonomous"
+      ]
+    }
+  },
+  "goal_markers": {
+    "requirement": "layout convention for reading a mandate's current section (serves R-02 and R-20)",
+    "rule": "The current section lies between a line holding only the current marker and a later line holding only the history marker (surrounding spaces allowed). A marker mentioned inside other text is not a marker. With no markers there is no bounded section and the whole file is read. One marker alone, or the two out of order, is malformed.",
+    "current_marker": "<!-- current-goal: complete -->",
+    "history_marker": "<!-- goal-history -->",
+    "cases": [
+      {
+        "name": "bounded",
+        "text": "# Goal\n\n<!-- current-goal: complete -->\n\nNOW\n\n<!-- goal-history -->\n\nOLD\n",
+        "current": "NOW",
+        "well_formed": true
+      },
+      {
+        "name": "marker named in prose",
+        "text": "Markers like `<!-- current-goal: complete -->` and `<!-- goal-history -->` bound the goal.\n<!-- current-goal: complete -->\nNOW `<!-- goal-history -->` still now\n<!-- goal-history -->\nOLD\n",
+        "current": "NOW `<!-- goal-history -->` still now",
+        "well_formed": true
+      },
+      {
+        "name": "indented markers",
+        "text": "  <!-- current-goal: complete -->  \nNOW\n\t<!-- goal-history -->\nOLD\n",
+        "current": "NOW",
+        "well_formed": true
+      },
+      {
+        "name": "no markers",
+        "text": "# Goal\n\nNOW\n",
+        "current": null,
+        "well_formed": true
+      },
+      {
+        "name": "history marker missing",
+        "text": "<!-- current-goal: complete -->\nNOW\n",
+        "current": null,
+        "well_formed": false
+      },
+      {
+        "name": "current marker missing",
+        "text": "NOW\n<!-- goal-history -->\nOLD\n",
+        "current": null,
+        "well_formed": false
+      },
+      {
+        "name": "out of order",
+        "text": "<!-- goal-history -->\nOLD\n<!-- current-goal: complete -->\nNOW\n",
+        "current": null,
+        "well_formed": false
+      }
+    ]
+  }
+}

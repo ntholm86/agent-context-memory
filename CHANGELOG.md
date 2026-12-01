@@ -11,6 +11,9 @@
   correction, erasure and retrieval without selecting an implementation.
 - Clarified the trust-state vocabulary and first-reader degraded-state guidance.
 - Reconciled ordinary append-only preservation with authorized R-08 erasure.
+- Added `reference-layout/conformance.json`: the reference layout's record
+  fields and goal-file markers as examples with expected results, run by each
+  implementation so their copies cannot drift.
 - Records name their actor mode (human-guided or autonomous); a record's
   standing comes from its tier and evidence, never from its actor mode (R-03,
   R-16).
