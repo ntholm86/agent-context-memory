@@ -11,6 +11,9 @@
   correction, erasure and retrieval without selecting an implementation.
 - Clarified the trust-state vocabulary and first-reader degraded-state guidance.
 - Reconciled ordinary append-only preservation with authorized R-08 erasure.
+- Records name their actor mode (human-guided or autonomous); a record's
+  standing comes from its tier and evidence, never from its actor mode (R-03,
+  R-16).
 
 ## v0.9.0 - 2026-11-28
 
