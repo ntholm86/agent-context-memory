@@ -11,6 +11,8 @@
   correction, erasure and retrieval without selecting an implementation.
 - Clarified the trust-state vocabulary and first-reader degraded-state guidance.
 - Reconciled ordinary append-only preservation with authorized R-08 erasure.
+- The glossary no longer repeats the projection-state and retention values;
+  it defines each term and points to R-19 and R-08, the one place they are stated.
 - Added `reference-layout/conformance.json`: the reference layout's record
   fields and goal-file markers as examples with expected results, run by each
   implementation so their copies cannot drift.
