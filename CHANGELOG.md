@@ -2,6 +2,9 @@
 
 ## Unreleased - 0.10.0-dev
 
+- Added a reference-layout `skills/` scope so skills derived from a memory's
+  records can live with their governing `goal.md`, `learning.md` and `records/`
+  instead of requiring a separate work repository.
 - Added explicit policy state to the accepted-record envelope.
 - Added durable acceptance receipts and four observable submission states.
 - Added projection freshness, deletion and correction-coverage states.
