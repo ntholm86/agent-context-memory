@@ -6,7 +6,7 @@
 
 An agent starting a task begins from what earlier work learned, found and was corrected on, read from a memory kept apart from the code and organised by scope. One person is a team of one; only the number of people and agents writing changes.
 
-Agent Context Memory is abbreviated **ACM**. An ACM repository used by a team is called **Shared ACM**. Versions through 0.8.0 were published as Shared Agent Context Memory (SACM); that history and those citations remain valid.
+Agent Context Memory is abbreviated **ACM**. An ACM repository used by a team is called **Shared ACM**. Versions 0.7.0 through 0.8.0 were published as Shared Agent Context Memory (SACM); that history and those citations remain valid.
 
 ![Illustration: without shared memory each person and agent can start from zero; with Agent Context Memory, the team's people and agents read a goal, what has been learned and the records first, and keep records as they work.](./images/agent-context-memory.svg)
 
