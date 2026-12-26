@@ -1,7 +1,40 @@
 {
   "about": "Machine-readable examples for the illustrative reference layout (SPEC section 7). Implementations of the layout run these in their own tests, so the copies they keep cannot drift. Not normative beyond the requirements they illustrate.",
   "record_envelope": {
-    "requirement": "R-16",
+    "requirement": "illustrative reference-layout file header combining R-16 writer fields with local-file placeholders for R-18/R-19/R-20/R-04 state (see field_ownership)",
+    "time_note": "In a local reference-layout file, 'time' is non-authoritative writer event time; authoritative acceptance time, ordering reference, submission-state, and acceptance-receipt are assigned exclusively by the R-18 acceptance boundary and MUST NOT be self-declared as accepted by a writer.",
+    "field_ownership": {
+      "writer_r16": [
+        "record",
+        "format",
+        "time",
+        "scope",
+        "repository",
+        "agent",
+        "actor-mode",
+        "authority",
+        "session",
+        "mandate",
+        "sensitivity-or-data-class",
+        "retention-state",
+        "retention-policy-revision",
+        "training-use-policy",
+        "provenance",
+        "source-or-derivation"
+      ],
+      "acceptance_boundary_r18": [
+        "submission-state",
+        "acceptance-receipt"
+      ],
+      "projection_and_retrieval_r19_r20": [
+        "projection-state",
+        "conflict-state"
+      ],
+      "evidence_tier_r04": [
+        "independent-evidence-state",
+        "independent-evidence-receipt"
+      ]
+    },
     "required_fields": [
       "record",
       "format",
