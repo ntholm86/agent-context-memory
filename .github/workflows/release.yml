@@ -60,7 +60,7 @@ jobs:
           fi
           SPEC_V=$(git show "${VERSION}:SPEC.md" | tr -d '\r' | sed -n 's/^\*\*Version:\*\* *\([^[:space:]]*\)[[:space:]]*$/\1/p' | head -n1)
           CFF_V=$(git show "${VERSION}:CITATION.cff" | tr -d '\r' | sed -n 's/^version: *"\{0,1\}\([^"[:space:]]*\)"\{0,1\}[[:space:]]*$/\1/p' | head -n1)
-          ZEN_V=$(git show "${VERSION}:.zenodo.json" | tr -d '\r' | sed -n 's/^ *"version": *"\([^"]*\)".*/\1/p' | head -n1)
+          ZEN_V=$(git show "${VERSION}:.zenodo.json" | jq -r '.version // empty')
           for PAIR in "SPEC.md:${SPEC_V}" "CITATION.cff:${CFF_V}" ".zenodo.json:${ZEN_V}"; do
             if [ "${PAIR#*:}" != "${NUMBER}" ]; then
               echo "${PAIR%%:*} states version '${PAIR#*:}', expected ${NUMBER}."
