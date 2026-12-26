@@ -4,7 +4,12 @@
 
 - Added explicit policy state to the accepted-record envelope.
 - Added durable acceptance receipts and four observable submission states.
+- Required acceptance-owned record time and order, separate from writer-reported
+  event dates, with R-18 checks for forged values and stable retries.
 - Added projection freshness, deletion and correction-coverage states.
+- Clarified derived-claim source dependence: retellings are not independent
+  support, unknown independence stays explicit, and the R-19 check distinguishes
+  shared sources from independent observations and follows dependent corrections.
 - Added retention and erasure lifecycle states, including incomplete erasure.
 - Added provenance/conflict-aware retrieval candidate state.
 - Added a cross-requirement exercise composing acceptance, projection,
