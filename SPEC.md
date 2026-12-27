@@ -1,10 +1,10 @@
 # Agent Context Memory (ACM) Specification
 
-**Version:** 0.10.0-dev
-**Date:** 2026-11-29
+**Version:** 0.10.0
+**Date:** 2026-12-27
 **Author:** Nils Wendelboe Holmager
 **License:** CC BY-SA 4.0
-**Status:** Working draft; not an implementation-conformance claim. Every requirement is Proposed: none has been exercised by anyone but its author.
+**Status:** Proposed specification; not an implementation-conformance claim. Every requirement is Proposed: none has been exercised by anyone but its author.
 
 ## Abstract
 
@@ -23,9 +23,7 @@ The specification defines required properties, not a mandatory vendor, configura
 ACM operationalizes [Principles of Earned Autonomy (PEA)](https://github.com/ntholm86/principles-of-earned-autonomy).
 It can be implemented independently of that reference ecosystem.
 
-The specification was named Shared Agent Context Memory (SACM) in versions 0.7.0 through 0.8.0 (and Agent Context Memory up to 0.5.0). That name remains in historical releases and citations; v0.9.0 restores ACM as the specification name and uses Shared ACM only for a team use of it. The current draft is unpublished and begins v0.10.0. Its trust-state changes
-are development work after the published v0.9.0 release; publication remains a
-separate decision. Every requirement remains Proposed.
+The specification was named Shared Agent Context Memory (SACM) in versions 0.7.0 through 0.8.0 (and Agent Context Memory up to 0.5.0). That name remains in historical releases and citations; v0.9.0 restores ACM as the specification name and uses Shared ACM only for a team use of it. Version 0.10.0 adds the trust-state contract (acceptance receipts, chronology, projection freshness and source dependence, retention and erasure lifecycle, provenance-aware retrieval, scale checks, actor mode, and the derived `skills/` scope). Every requirement remains Proposed.
 
 ## Reading
 

@@ -1,6 +1,6 @@
 # Agent Context Memory (ACM)
 
-**A specification for how AI-assisted work is kept organised in one shared memory, so that humans can audit it and stay responsible for the result.** Current development version 0.10.0-dev; latest published version 0.9.0.
+**A specification for how AI-assisted work is kept organised in one shared memory, so that humans can audit it and stay responsible for the result.** Version 0.10.0.
 
 📄 **[Read the full specification →](./SPEC.md)**
 
@@ -42,6 +42,6 @@ already conforms.
 
 ## Citation
 
-Cite ACM using [CITATION.cff](./CITATION.cff). The latest published release is v0.9.0, with version DOI [10.5281/zenodo.24624570](https://doi.org/10.5281/zenodo.24624570); the concept DOI [10.5281/zenodo.20785505](https://doi.org/10.5281/zenodo.20785505) covers all versions. Version 0.8.0 is preserved at [10.5281/zenodo.24469043](https://doi.org/10.5281/zenodo.24469043), 0.7.0 at [10.5281/zenodo.24455165](https://doi.org/10.5281/zenodo.24455165), and 0.5.0 at [10.5281/zenodo.24431974](https://doi.org/10.5281/zenodo.24431974). Published versions retain the title under which they were released. `0.10.0-dev` is an unpublished working draft and has no release DOI.
+Cite ACM using [CITATION.cff](./CITATION.cff). The concept DOI [10.5281/zenodo.20785505](https://doi.org/10.5281/zenodo.20785505) covers all versions (including v0.10.0 once archived on Zenodo). Earlier archived versions: v0.9.0 at [10.5281/zenodo.24624570](https://doi.org/10.5281/zenodo.24624570), v0.8.0 at [10.5281/zenodo.24469043](https://doi.org/10.5281/zenodo.24469043), v0.7.0 at [10.5281/zenodo.24455165](https://doi.org/10.5281/zenodo.24455165), and v0.5.0 at [10.5281/zenodo.24431974](https://doi.org/10.5281/zenodo.24431974). Published versions retain the title under which they were released.
 
 [CC BY-SA 4.0](./LICENSE) — [Nils Wendelboe Holmager](https://nilsholmager.com/), 2026

@@ -1,8 +1,8 @@
 {
   "title": "Agent Context Memory (ACM): A Governance-First Specification",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "language": "eng",
-  "description": "<p><strong>What this is.</strong> Agent Context Memory (ACM) is a governance-first specification for how AI-assisted work is kept organised in memory separate from repositories of work. A team use is called Shared ACM; the same model serves one person or an organisation.</p><p><strong>Contribution.</strong> ACM treats agent memory as an authorization problem. Its Mandate Gate requires principal-confirmed intent before governed work. Memory is organised into Intent, Trace, and Evidence tiers; work repositories bind to repository-level scopes by identity; and 21 numbered requirements specify checks for authority, append-only recording, independent evidence, scoped retrieval, and bounded startup cost.</p><p><strong>v0.9.0 release.</strong> This version restores Agent Context Memory as the canonical public specification name. Shared ACM describes a team use, not a separate specification. The 21 requirements, their checks, and their Proposed status are unchanged. Earlier SACM releases and citations remain historical records.</p><p><strong>Relationship to PEA.</strong> ACM implements the <a href='https://doi.org/10.5281/zenodo.24624324'>Principles of Earned Autonomy (PEA)</a> for the context-memory design problem. It can be used independently of the author's implementations. Agent Evidence Proxy can supply an external evidence boundary, but ACM claims no implementation conformance.</p><p><strong>Claims and limitations.</strong> Every requirement is Proposed. The specification does not claim that any named implementation is conformant, that a hash chain prevents full-ledger rewriting, or that model reasoning itself is made correct. It acknowledges CoALA, Generative Agents, MemGPT, RBAC/MAC, and audit-log prior art.</p><p><strong>Read in this order.</strong> README.md, then SPEC.md.</p>",
+  "description": "<p><strong>What this is.</strong> Agent Context Memory (ACM) is a governance-first specification for keeping AI-assisted work organised in one shared memory separate from repositories of work. A team use is called Shared ACM; the same model serves one person or an organisation. Its Mandate Gate requires principal-confirmed intent before governed work, organising memory into Intent, Trace, and Evidence tiers with 21 numbered requirements and checks.</p><p><strong>Role in the Earned Autonomy stack.</strong> ACM implements the <a href='https://doi.org/10.5281/zenodo.19732890'>Principles of Earned Autonomy (PEA)</a> for context memory and provides the governed memory layer of the <a href='https://doi.org/10.5281/zenodo.25633192'>Earned Autonomy Operating Model (EAOM)</a>. It stands on its own and can be implemented without the author's tools; <a href='https://doi.org/10.5281/zenodo.24624043'>Agent Evidence Proxy (AEP)</a> can supply an external evidence boundary.</p><p><strong>v0.10.0 release.</strong> Adds the shared-memory trust-state contract: explicit accepted-record policy envelopes and actor-mode (R-16), durable acceptance receipts and acceptance-owned chronology (R-18), projection freshness, source-dependence, and correction/challenge coverage (R-19), retention, legal-hold, and erasure lifecycle states (R-08), provenance- and conflict-aware retrieval with 1x/10x/100x scale trials (R-20), a cross-requirement lifecycle exercise, the derived root skills/ scope (R-14), and reference-layout/conformance.json.</p><p><strong>Evidence and limitations.</strong> Every requirement is Proposed. The specification does not claim that any named implementation is conformant, that a hash chain prevents full-ledger rewriting, or that model reasoning itself is made correct. It acknowledges CoALA, Generative Agents, MemGPT, RBAC/MAC, and audit-log prior art.</p><p><strong>Canonical source.</strong> Read README.md, then SPEC.md in the <a href='https://github.com/ntholm86/agent-context-memory'>GitHub repository</a>.</p>",
   "creators": [
     {
       "name": "Holmager, Nils Wendelboe",
@@ -13,28 +13,29 @@
   "license": "CC-BY-SA-4.0",
   "access_right": "open",
   "keywords": [
-    "context memory",
-    "agent memory",
+    "earned autonomy",
     "AI governance",
+    "autonomous agents",
+    "observable autonomy",
+    "agent context memory",
+    "ACM",
+    "agent memory",
     "mandate gate",
     "RBAC",
-    "authorization",
-    "autonomous agents",
-    "earned autonomy",
-    "observable autonomy",
-    "capture-author separation",
-    "large language models",
-    "agent safety",
-    "shared memory",
-    "ACM",
-    "Agent Context Memory",
-    "specification"
+    "specification",
+    "large language models"
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24624324",
-      "relation": "isSupplementTo",
+      "identifier": "10.5281/zenodo.19732890",
+      "relation": "isDerivedFrom",
       "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25633192",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report",
       "scheme": "doi"
     },
     {
@@ -44,28 +45,16 @@
       "scheme": "doi"
     },
     {
-      "identifier": "10.5281/zenodo.19732889",
-      "relation": "isDerivedFrom",
-      "resource_type": "software",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.5281/zenodo.19732826",
+      "identifier": "10.5281/zenodo.24624743",
       "relation": "isSupplementedBy",
       "resource_type": "software",
       "scheme": "doi"
     },
     {
-      "identifier": "10.5281/zenodo.18417872",
+      "identifier": "10.5281/zenodo.20742416",
       "relation": "isSupplementTo",
-      "resource_type": "publication",
+      "resource_type": "publication-preprint",
       "scheme": "doi"
-    },
-    {
-      "identifier": "https://github.com/ntholm86/agent-context-memory",
-      "relation": "isSupplementTo",
-      "resource_type": "software",
-      "scheme": "url"
     },
     {
       "identifier": "10.48550/arXiv.2309.02427",
@@ -86,7 +75,7 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Versions up to 0.5.0 were published as Agent Context Memory (ACM); versions 0.7.0 through 0.8.0 were published as Shared Agent Context Memory (SACM). v0.9.0 restores ACM as the specification name and uses Shared ACM only for a team use of it. Historical titles and citations remain unchanged. Version 0.7.1 changes only that record's metadata and version/date strings; version 0.8.0 renamed mission.md to goal.md. v0.9.0 changes identity and release metadata, not the 21 requirements or their Proposed status.",
+  "notes": "Versions up to 0.5.0 were published as Agent Context Memory (ACM); versions 0.7.0 through 0.8.0 were published as Shared Agent Context Memory (SACM). v0.9.0 restored ACM as the specification name. v0.10.0 adds the trust-state contract (R-08, R-16, R-18, R-19, R-20), the root skills/ derived-output scope, and reference-layout/conformance.json; all 21 requirements remain Proposed.",
   "references": [
     "Sumers, T. R., Yao, S., Narasimhan, K., & Griffiths, T. L. (2023). Cognitive Architectures for Language Agents. arXiv:2309.02427.",
     "Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023). Generative Agents: Interactive Simulacra of Human Behavior. arXiv:2304.03442.",
